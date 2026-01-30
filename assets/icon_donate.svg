@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>CB591BF7-96EE-4F06-913C-78688696A913</title>
+    <defs>
+        <filter x="-2.3%" y="-4.1%" width="104.6%" height="108.8%" filterUnits="objectBoundingBox" id="filter-1">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.909019362   0 0 0 0 0.93173096   0 0 0 0 0.955862032  0 0 0 1 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Flow" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="3.1.1_My-Requests.-Expired" transform="translate(-121.000000, -252.000000)">
+            <g id="card/request-copy" filter="url(#filter-1)" transform="translate(15.000000, 188.000000)">
+                <g id="icon/buy" transform="translate(112.000000, 70.000000)">
+                    <polygon id="Path" points="0 0 16 0 16 16 0 16"></polygon>
+                    <path d="M14.325,2.29503334 C12.51875,0.84899828 9.728125,1.06620108 7.99999636,2.74134046 C6.271875,1.06620108 3.48125,0.846022899 1.675,2.29503334 C-0.675,4.17844938 -0.33125,7.24904236 1.34375,8.87657565 L6.825,14.1935811 C7.1375,14.49707 7.55625,14.6666667 7.99999636,14.6666667 C8.446875,14.6666667 8.8625,14.5000453 9.175,14.1965565 L14.65625,8.87955103 C16.328125,7.25201774 16.678125,4.18142476 14.325,2.29503334 Z M13.5875,7.87387232 L8.10625,13.1908778 C8.03125,13.2622869 7.96875,13.2622869 7.89375,13.1908778 L2.4125,7.87387232 C1.271875,6.76703067 1.040625,4.67236259 2.640625,3.38997347 C3.85625,2.41702396 5.73125,2.56281761 6.90625,3.70238846 L8,4.7645994 L9.09375,3.70238846 C10.275,2.55686685 12.15,2.41702396 13.359375,3.38699809 C14.95625,4.66938721 14.71875,6.77595681 13.5875,7.87387232 L13.5875,7.87387232 Z" id="Shape" fill="#F46767" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>2C1A3883-21CF-45F2-8156-B240FCF1D408</title>
+    <g id="Profile_24_11" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="My-VendeeX_Default" transform="translate(-15.000000, -365.000000)">
+            <g id="my-deals" transform="translate(0.000000, 355.000000)">
+                <g id="icon/profile/my-deals" transform="translate(15.000000, 10.000000)">
+                    <rect id="Rectangle" x="0" y="0" width="28" height="28"></rect>
+                    <path
+                        d="M22.5622172,22.0873692 C22.5622172,22.559831 22.2006421,22.9440045 21.7559722,22.9440045 L5.80624501,22.9440045 C5.36157506,22.9440045 5,22.559831 5,22.0873692 L5,5.85663532 C5,5.3841735 5.36157506,5 5.80624501,5 L21.7559722,5 C22.2006421,5 22.5622172,5.3841735 22.5622172,5.85663532 L22.5622172,22.0873692 Z"
+                        id="Path" stroke="#2BB473" stroke-width="1.8"></path>
+                    <polygon id="Path" stroke="#2BB473" stroke-width="1.8"
+                        points="16.5434522 5 16.5434522 12.0916997 13.7811086 10.4261524 11.018765 12.0916997 11.018765 5"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

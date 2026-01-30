@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>275A7F86-AB59-4427-9119-BD7EC42F2503</title>
+    <defs>
+        <filter x="-2.3%" y="-5.1%" width="104.6%" height="110.8%" filterUnits="objectBoundingBox" id="filter-1">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.909019362   0 0 0 0 0.93173096   0 0 0 0 0.955862032  0 0 0 1 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Flow" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="8.1.1_My-Deals_by-Vendor" transform="translate(-135.000000, -292.000000)">
+            <g id="card/deals/vendor" filter="url(#filter-1)" transform="translate(15.000000, 228.000000)">
+                <g id="icon/date-range" transform="translate(126.000000, 70.000000)">
+                    <polygon id="Path" points="0 0 16 0 16 16 0 16"></polygon>
+                    <path d="M12.6666667,2.66666667 L12,2.66666667 L12,1.33333333 L10.6666667,1.33333333 L10.6666667,2.66666667 L5.33333333,2.66666667 L5.33333333,1.33333333 L4,1.33333333 L4,2.66666667 L3.33333333,2.66666667 C2.59333333,2.66666667 2.00666667,3.26666667 2.00666667,4 L2,13.3333333 C2,14.0666667 2.59333333,14.6666667 3.33333333,14.6666667 L12.6666667,14.6666667 C13.4,14.6666667 14,14.0666667 14,13.3333333 L14,4 C14,3.26666667 13.4,2.66666667 12.6666667,2.66666667 Z M12.6666667,13.3333333 L3.33333333,13.3333333 L3.33333333,6.66666667 L12.6666667,6.66666667 L12.6666667,13.3333333 Z M12.6666667,5.33333333 L3.33333333,5.33333333 L3.33333333,4 L12.6666667,4 L12.6666667,5.33333333 Z M8,8.66666667 L11.3333333,8.66666667 L11.3333333,12 L8,12 L8,8.66666667 Z" id="Shape" fill="#2BB473" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

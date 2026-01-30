@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>D280B3ED-88C7-4FC9-AF7B-90B81DA28C41</title>
+    <defs>
+        <filter x="-2.3%" y="-5.1%" width="104.6%" height="110.8%" filterUnits="objectBoundingBox" id="filter-1">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.909019362   0 0 0 0 0.93173096   0 0 0 0 0.955862032  0 0 0 1 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Flow" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="8.1.1_My-Deals_by-Vendor" transform="translate(-135.000000, -316.000000)">
+            <g id="card/deals/vendor" filter="url(#filter-1)" transform="translate(15.000000, 228.000000)">
+                <g id="icon/buy" transform="translate(126.000000, 94.000000)">
+                    <polygon id="Path" points="0 0 16 0 16 16 0 16"></polygon>
+                    <path d="M6.6,0.666666667 C7.00333333,0.666666667 7.37,0.828 7.634,1.092 L7.634,1.092 L14.234,7.692 C14.498,7.956 14.6666667,8.33 14.6666667,8.73333333 C14.6666667,9.13666667 14.5053333,9.50333333 14.234,9.76733333 L14.234,9.76733333 L9.10066667,14.9006667 C8.83666667,15.172 8.47,15.3333333 8.06666667,15.3333333 C7.66333333,15.3333333 7.29666667,15.172 7.03266667,14.908 L7.03266667,14.908 L0.432666667,8.308 C0.161333333,8.03666667 0,7.67 0,7.26666667 L0,7.26666667 L0,2.13333333 C0,1.32666667 0.66,0.666666667 1.46666667,0.666666667 L1.46666667,0.666666667 Z M6.6,2.126 L6.6,2.13333333 L1.46666667,2.13333333 L1.46666667,7.26666667 L8.06666667,13.874 L13.2,8.726 L6.6,2.126 Z M3.05555556,2.5 C3.73057025,2.5 4.27777778,3.04720753 4.27777778,3.72222222 C4.27777778,4.39723692 3.73057025,4.94444444 3.05555556,4.94444444 C2.38054086,4.94444444 1.83333333,4.39723692 1.83333333,3.72222222 C1.83333333,3.04720753 2.38054086,2.5 3.05555556,2.5 Z" id="Combined-Shape" fill="#2BB473" fill-rule="nonzero" transform="translate(7.333333, 8.000000) scale(-1, 1) translate(-7.333333, -8.000000) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

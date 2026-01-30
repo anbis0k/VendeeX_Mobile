@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>A901029C-FF3A-41C9-96EE-0E349D76E154</title>
+    <g id="Community_28_10" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Com_Members" transform="translate(-150.000000, -583.000000)">
+            <g id="btn/joined" transform="translate(16.000000, 567.000000)">
+                <g id="joined" transform="translate(134.000000, 12.000000)">
+                    <g id="icon/joined" transform="translate(0.000000, 4.000000)">
+                        <circle id="Oval" fill="#2BB473" cx="8" cy="8" r="8"></circle>
+                        <polygon id="Path" stroke="#FFFFFF" stroke-width="0.5" fill="#FFFFFF" fill-rule="nonzero" stroke-linejoin="round" points="6.50746269 9.68137214 4.62686567 7.81116517 4 8.43456749 6.50746269 10.9281768 11.880597 5.58472829 11.2537313 4.96132597"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

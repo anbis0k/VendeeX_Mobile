@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="35px" height="35px" viewBox="0 0 35 35" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>22ADA27A-2859-4FB2-80E6-A57E2A30054F</title>
+    <defs>
+        <filter x="-2.3%" y="-3.9%" width="104.6%" height="108.3%" filterUnits="objectBoundingBox" id="filter-1">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.909019362   0 0 0 0 0.93173096   0 0 0 0 0.955862032  0 0 0 1 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Mobile" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="2_Home" transform="translate(-143.000000, -185.000000)">
+            <g id="card/offer-0" filter="url(#filter-1)" transform="translate(15.000000, 136.000000)">
+                <g id="price" transform="translate(134.000000, 55.000000)">
+                    <g id="icon/price" transform="translate(0.333333, 0.333333)">
+                        <polygon id="Path" points="0 0 21.3333333 0 21.3333333 21.3333333 0 21.3333333"></polygon>
+                        <path d="M9.2,2.66666667 C9.64,2.66666667 10.04,2.84266667 10.328,3.13066667 L10.328,3.13066667 L17.528,10.3306667 C17.816,10.6186667 18,11.0266667 18,11.4666667 C18,11.9066667 17.824,12.3066667 17.528,12.5946667 L17.528,12.5946667 L11.928,18.1946667 C11.64,18.4906667 11.24,18.6666667 10.8,18.6666667 C10.36,18.6666667 9.96,18.4906667 9.672,18.2026667 L9.672,18.2026667 L2.472,11.0026667 C2.176,10.7066667 2,10.3066667 2,9.86666667 L2,9.86666667 L2,4.26666667 C2,3.38666667 2.72,2.66666667 3.6,2.66666667 L3.6,2.66666667 Z M9.2,4.25866667 L9.2,4.26666667 L3.6,4.26666667 L3.6,9.86666667 L10.8,17.0746667 L16.4,11.4586667 L9.2,4.25866667 Z M5.33333333,4.66666667 C6.069713,4.66666667 6.66666667,5.26362033 6.66666667,6 C6.66666667,6.73637967 6.069713,7.33333333 5.33333333,7.33333333 C4.59695367,7.33333333 4,6.73637967 4,6 C4,5.26362033 4.59695367,4.66666667 5.33333333,4.66666667 Z" id="Combined-Shape" fill="#2BB473" fill-rule="nonzero" transform="translate(10.000000, 10.666667) scale(-1, 1) translate(-10.000000, -10.666667) "></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

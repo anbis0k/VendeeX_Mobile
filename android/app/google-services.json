@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1095824812155",
+    "project_id": "ivory-setup-288402",
+    "storage_bucket": "ivory-setup-288402.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095824812155:android:66250b58ea08aed1765ade",
+        "android_client_info": {
+          "package_name": "com.vendeex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1095824812155-6vl89nn45ila87uv8nl9n26bfgl55hom.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCe3JdW6xF__rFlKrnOuCDheSkrcF7vmoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1095824812155-6vl89nn45ila87uv8nl9n26bfgl55hom.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

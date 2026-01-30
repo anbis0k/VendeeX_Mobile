@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>5BE7A2E6-A3B3-4CDD-8E64-04B933F9876C</title>
+    <g id="Profile_24_11" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="My-VendeeX_Default" transform="translate(-15.000000, -525.000000)">
+            <g id="faq's" transform="translate(0.000000, 515.000000)">
+                <g id="icon/profile/faq_s" transform="translate(15.000000, 10.000000)">
+                    <rect id="Rectangle" x="0" y="0" width="28" height="28"></rect>
+                    <polygon id="Path" fill="#2A6E91" fill-rule="nonzero"
+                        points="13 20 15 20 15 18 13 18"></polygon>
+                    <path
+                        d="M14,8 C11.79,8 10,9.79 10,12 L12,12 C12,10.9 12.9,10 14,10 C15.1,10 16,10.9 16,12 C16,14 13,13.75 13,17 L15,17 C15,14.75 18,14.5 18,12 C18,9.79 16.21,8 14,8 Z"
+                        id="Path" fill="#2A6E91" fill-rule="nonzero"></path>
+                    <circle id="Oval" stroke="#2A6E91" stroke-width="2" cx="14" cy="14"
+                        r="10"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

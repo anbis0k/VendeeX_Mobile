@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>E9CC2919-3FB6-46EC-9BAE-AC9484A648D9</title>
+    <g id="Profile" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="6.0_Profile.-Default-view" transform="translate(-336.000000, -392.000000)">
+            <g id="basic-info" transform="translate(0.000000, 379.000000)">
+                <g id="icon/edit-profile" transform="translate(336.000000, 13.000000)">
+                    <polygon id="Path" points="0 0 24 0 24 24 0 24"></polygon>
+                    <path d="M3.42857143,17 L3.42857143,20.5714286 L7,20.5714286 L17.5333333,10.0380952 L13.9619048,6.46666667 L3.42857143,17 Z M6.20952381,18.6666667 L5.33333333,18.6666667 L5.33333333,17.7904762 L13.9619048,9.16190476 L14.8380952,10.0380952 L6.20952381,18.6666667 Z M20.2952381,5.93333333 L18.0666667,3.7047619 C17.8761905,3.51428571 17.6380952,3.42857143 17.3904762,3.42857143 C17.1428571,3.42857143 16.9047619,3.52380952 16.7238095,3.7047619 L14.9809524,5.44761905 L18.552381,9.01904762 L20.2952381,7.27619048 C20.6666667,6.9047619 20.6666667,6.3047619 20.2952381,5.93333333 Z" id="Shape" fill="#2BB473" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
